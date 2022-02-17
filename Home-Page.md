@@ -2,11 +2,13 @@
 
 [Getting Started](#)
 
-[Special points about JS to note](#)
+[Input / Output](https://github.com/polarity-cf/compe.js/wiki/Input---Output)
 
 [Utilities](#)
 
 [Basic Data Structures](#)
+
+[Special points about JS to note](#)
 
 [Advance Data Strucutres](#)
 
