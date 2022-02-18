@@ -4,7 +4,7 @@
 
 [Input / Output](https://github.com/polarity-cf/compe.js/wiki/Input---Output)
 
-[Utilities](#)
+[Utilities](https://github.com/polarity-cf/compe.js.wiki.git)
 
 [Basic Data Structures](#)
 
