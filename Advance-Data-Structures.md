@@ -1,0 +1,6 @@
+# Advance Data Structures
+## Overview
+These data structures are uncommon and usually can only be found in competitive programming.
+
+## [`DSU`](https://github.com/polarity-cf/compe.js/wiki/Disjointed-Set-Union)
+
