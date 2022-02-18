@@ -6,7 +6,7 @@
 
 [Utilities](https://github.com/polarity-cf/compe.js.wiki.git)
 
-[Basic Data Structures](#)
+[Basic Data Structures](https://github.com/polarity-cf/compe.js/wiki/Basic-Data-Structures)
 
 [Special points about JS to note](#)
 
