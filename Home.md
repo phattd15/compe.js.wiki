@@ -16,7 +16,7 @@
 
 [Graph](#)
 
-[Modular Operators & Combinatorics](#)
+[Modulo Operators & Combinatorics](https://github.com/polarity-cf/compe.js/wiki/Modulo-Operators-&-Combinatorics)
 
 [String](#)
 
