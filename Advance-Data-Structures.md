@@ -2,8 +2,10 @@
 ## Overview
 These data structures are uncommon and usually can only be found in competitive programming.
 
-## [`DSU`](https://github.com/polarity-cf/compe.js/wiki/Disjointed-Set-Union)
+## [`Disjoint Set Union`](https://github.com/polarity-cf/compe.js/wiki/Disjointed-Set-Union)
 
-## [`SegmentTree`](https://github.com/polarity-cf/compe.js/wiki/Segment-Tree)
+## [`Segment Tree`](https://github.com/polarity-cf/compe.js/wiki/Segment-Tree)
 
-## [`LazySegmentTree`](https://github.com/polarity-cf/compe.js/wiki/Lazy-Segment-Tree)
+## [`Lazy Segment Tree`](https://github.com/polarity-cf/compe.js/wiki/Lazy-Segment-Tree)
+
+## [`Fenwick Tree`](https://github.com/polarity-cf/compe.js/wiki/Fenwick-Tree---Binary-Indexed-Tree)
