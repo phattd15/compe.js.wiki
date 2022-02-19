@@ -32,3 +32,4 @@ const dfs = (graph: Graph, source: number, preFn: preVisit, postFn: postVisit): 
 };
 ```
 - As you can see, the source code has 2 important parts, the `preVisit` and `postVisit` function. Along with dynamic programming method, you should be able to solve most easy level problems, which is what this library aiming to.
+- We recommend you to code the dfs yourself.
