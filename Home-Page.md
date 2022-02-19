@@ -10,7 +10,7 @@
 
 [Special points about JS to note](#)
 
-[Advance Data Strucutres](#)
+[Advance Data Strucutres](https://github.com/polarity-cf/compe.js/wiki/Advance-Data-Structures)
 
 [Graph](#)
 
