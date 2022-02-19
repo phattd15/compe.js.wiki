@@ -7,8 +7,20 @@
 - The default `FenwickTree` supports range sum query.
 ## Functionalities
 ### `O(n)`
-- `FenwickTree(elemCount: number, identityValue?, merger?)`: Create a new instance of `FenwickTree` that supports `elemCount + 1` values within the range [0, elemCount].
+- `FenwickTree(elemCount: number, identityValue?, merger?)`: Create a new instance of `FenwickTree` that supports an array of `elemCount` values (0-indexed).
 ### `O(log(n))`
 - `query(index: number)`: Returns the query on range [0, index].
 - `update(index: number, delta)`: Update the value at index to `merger(tree[index], delta)`.
+## Example
+```
+let t = new FenwickTree(6); // t = [0, 0, 0, 0, 0, 0]
+t.update(3, 5); // t = [0, 0, 0, 5, 0, 0]
+t.update(1, 3); // t = [0, 3, 0, 5, 0, 0]
+t.update(4, -1); // t = [0, 3, 0, 5, -1, 0]
+t.query(5); // > 7
+t.query(1); // > 3
+t.query(3); // > 8
 
+// range XOR query
+let rangeXORQuery = new FenwickTree(6, 0, (a, b) => a^b);
+```
