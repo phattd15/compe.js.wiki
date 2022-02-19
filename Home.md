@@ -2,6 +2,8 @@
 
 [Getting Started](#)
 
+[Commands](#)
+
 [Input / Output](https://github.com/polarity-cf/compe.js/wiki/Input---Output)
 
 [Utilities](https://github.com/polarity-cf/compe.js.wiki.git)
@@ -14,7 +16,7 @@
 
 [Graph](#)
 
-[Combinatorics](#)
+[Modular Operators & Combinatorics](#)
 
 [String](#)
 
