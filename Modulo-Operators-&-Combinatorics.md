@@ -14,7 +14,7 @@
 - `setMod(mod: number)`: Set the global mod for the code to be `mod`.
 - `add(...args: number[])`: Returns the sum of arguments but after modulo division.
 - `sub(a: number, b: number)`; Returns `((a - b)%mod + mod)% mod`
-- `mul(...args: numbers[])`: Returns the sum of arguments but after modulo division.
+- `mul(...args: numbers[])`: Returns the product of arguments but after modulo division.
 #### `O(log(n))`
 - `pow(base: number, exponent: number)`: Returns `base` to the power of `exponent` after modulo division.
 - `inv(x: number)`: Returns the inverse modulo of x.
